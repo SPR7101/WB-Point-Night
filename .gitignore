@@ -1,0 +1,9 @@
+/build/
+*.exe
+*.dll
+*.zip
+*.so
+*.pdb
+/.lab/
+/data/
+/WB-Point-Night/
